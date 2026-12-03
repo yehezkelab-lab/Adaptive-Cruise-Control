@@ -1,5 +1,7 @@
 # 77 GHz MIMO FMCW Radar & Adaptive Cruise Control (ACC)
 
+![77 GHz FMCW Radar ACC Live Simulation](acc_demo.gif)
+
 End-to-end MATLAB simulation and live 2D road animation of a closed-loop 77 GHz MIMO FMCW automotive radar perception and Adaptive Cruise Control (ACC) pipeline, from raw IF beat-signal synthesis through longitudinal vehicle control.
 
 ## Pipeline Architecture (Stages 1–8)
